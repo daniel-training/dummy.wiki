@@ -1,5 +1,7 @@
 Welcome to the dummy wiki!
 
+```mermaid
+
 classDiagram
    direction RL
     Room "*" -- "1" User
@@ -40,4 +42,5 @@ classDiagram
         -String content   
         -Instant createdAt        
     }
-    
+
+```
